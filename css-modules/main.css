@@ -1,0 +1,264 @@
+/*
+	*** MAIN ***
+*/
+
+main {
+	display: grid;
+	grid-template-columns: 2fr 5fr;
+	flex-grow: 1;
+
+	#summary {
+		display: flex;
+		flex-direction: column;
+		gap: 15px;
+		padding: 25px;
+		background-color: var(--surface0);
+
+		#profile {
+			display: flex;
+			flex-direction: column;
+			gap: 10px;
+
+			.description { color: var(--secondary); }
+		}
+
+		#profile-picture {
+			align-self: center;
+			width: 200px;
+			height: 200px;
+			background-color: black;
+			border-radius: 50vh;
+			margin: 5px 0 10px;
+			overflow: hidden;
+			border: 2px solid var(--blue);
+
+			img {
+				width: auto;
+				height: auto;
+				aspect-ratio: 1.0;
+				max-width: 100%;
+				max-height: 100%;
+				object-fit: cover;
+			}
+		}
+
+		#abilities {
+			ul {
+				list-style: none;
+				display: flex;
+				flex-wrap: wrap;
+				gap: 7px 12px;
+				margin-bottom: 18px;
+
+				li {
+					padding: 5px 10px;
+					border: 1px solid var(--overlay2);
+					border-radius: 50vh;
+					text-align: center;
+					background-color: transparent;
+
+					&:hover {
+						background-color: var(--surface2);
+						cursor: default;
+					}
+
+					&.is-folded {
+						display: none;
+					}
+				}
+			}
+
+			.list-toggle {
+				border-radius: 50vh;
+				border: 2px dotted var(--overlay2);
+				padding: 5px 10px;
+				text-align: center;
+				background-color: transparent;
+				margin-bottom: 15px;
+				font-weight: bold;
+			}
+
+			.langs {
+				display: flex;
+				flex-direction: column;
+				gap: 7px;
+
+				p {
+					display: grid;
+					grid-template-columns: 1fr 2fr;
+					align-items: center;
+					gap: 10px;
+
+					span {
+						width: 170px;
+						height: 5px;
+						border-radius: 50vh;
+						background-color: var(--mantle);
+						position: relative;
+
+						&::after {
+							position: absolute;
+							top: 0;
+							left: 0;
+							content: "";
+							height: 5px;
+							border-radius: 50vh;
+							background-color: var(--blue);
+						}
+
+						&#fr-bar::after { width: 150px; }
+						&#en-bar::after { width: 135px; }
+					}
+				}
+			}
+		}
+
+		#contacts {
+			ul {
+				display: flex;
+				flex-direction: column;
+				gap: 12px;
+				list-style: none;
+
+				li {
+					font-family: "Mononoki Nerd Font", monospace;
+					display: flex;
+					flex-direction: column;
+					gap: 2px;
+
+					span {
+						font-family: "Mononoki Nerd Font", monospace;
+						color: var(--muted);
+						font-weight: bold;
+
+						&::before	{ content: "[ "; }
+						&::after	{ content: " ]"; }
+					}
+
+					/* Les adresses longues passent à la ligne au lieu d'être coupées */
+					a { overflow-wrap: anywhere; }
+				}
+			}
+		}
+	}
+
+	#details {
+		display: flex;
+		flex-direction: column;
+		padding: 25px;
+		gap: 25px;
+
+		.projects-container {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			background-color: var(--surface1);
+			padding: 15px;
+			border-radius: 7px;
+			gap: 10px;
+
+			article {
+				background-color: var(--mantle);
+				padding: 15px;
+				border: 1px solid var(--overlay2);
+				border-radius: 7px;
+				display: flex;
+				flex-direction: column;
+				gap: 15px;
+
+				.article-head {
+					display: flex;
+					justify-content: space-between;
+
+					h3 {
+						color: var(--blue);
+						font-weight: bold;
+						padding: 0;
+						border: none;
+					}
+
+					p {
+						font-size: 0.9rem;
+						color: var(--subtext0);
+					}
+				}
+
+				.article-main {
+					p {
+						text-align: justify;
+						font-size: 0.93rem;
+						line-height: 1.65;
+					}
+				}
+
+				.article-footer span {
+					color: var(--subtext0);
+					font-style: italic;
+				}
+
+				.article-footer a {
+					text-decoration: underline;
+
+					&::before { content: "[ "; }
+					&::after { content: " ]"; }
+				}
+			}
+		}
+
+		.ac-career-container {
+			display: flex;
+			flex-direction: column;
+			gap: 15px;
+			padding: 14px;
+
+			.ac-career-row {
+				display: grid;
+				grid-template-columns: 2fr 9fr;
+
+				> p {
+					font-family: "Mononoki Nerd Font";
+					color: var(--peach);
+				}
+
+				.ac-career-details {
+					display: flex;
+					flex-direction: column;
+					gap: 10px;
+
+					p { color: var(--subtext1); }
+
+					ul {
+						display: flex;
+						flex-direction: column;
+						gap: 7px;
+						padding: 0 25px;
+					}
+				}
+			}
+		}
+
+		#interests-container {
+			background-color: var(--surface1);
+			padding: 15px;
+			border-radius: 7px;
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			gap: 10px;
+
+			.interest-card {
+				padding: 15px;
+				border-radius: 7px;
+				background-color: var(--mantle);
+
+				h3 {
+					margin-bottom: 10px;
+					position: relative;
+
+					&:hover {
+						color: var(--blue);
+						cursor: default;
+					}
+				}
+			}
+		}
+	}
+}

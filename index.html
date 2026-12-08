@@ -1,56 +1,486 @@
 <!DOCTYPE html>
 <html lang="fr">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link rel="preconnect" href="https://www.nerdfonts.com">
+		<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400..700&display=swap" rel="stylesheet">
+		<link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+		<link rel="stylesheet" href="https://www.nerdfonts.com/assets/css/webfont.css">
+		<script>
+			(()  => {
+				try {
+					const saved = localStorage.getItem("theme");
+					const t		= saved === "light" || saved === "dark" ? saved : "dark";
+					document.documentElement.setAttribute("data-theme", t);
+				} catch(_) {
+					document.documentElement.setAttribute("data-theme", "dark");
+				}
+			})();
+		</script>
+		<link rel="stylesheet" href="./style.css">		
+		<!--<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">-->
+		<title>Arovanjanahary R. RANDRIANARISOA - CV</title>
+	</head>
 
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="index.css">
-	<title>Test page</title>
-</head>
+	<body>
+		<div class="main-container">
+			<header>
+				<div class="header-left" aria-hidden="true">
+					<div class="window-dots">
+						<span id="btn-r"></span>
+						<span id="btn-y"></span>
+						<span id="btn-g"></span>
+					</div>
 
-<body>
-	<header>
-		<h1 class="pg-title">Teste</h1>
-		<form>
-			<input type="search" name="search-bar" id="search-bar" placeholder="Rechercher...">
-			<button type="submit" id="search-button">Rechercher</button>
-		</form>
-		<nav>
-			<ul>
-				<li><a href="#">Accueil</a></li>
-				<li><a href="#">Navigation</a></li>
-				<li><a href="#">À propos</a></li>
-			</ul>
-		</nav>
-	</header>
+					<p>aro@overlord: ~/cv</p>
+				</div>
 
-	<div class="main-container">
-		<div class="lateral-menu">
-			<p class="lateral-menu-title">Navigation</p>
-			<nav>
-				<ul>
-					<li><a href="#">Lien 1</a></li>
-					<li><a href="#">Lien 2</a></li>
-					<li><a href="#">Lien 3</a></li>
-					<li><a href="#">Lien 4</a></li>
-					<li><a href="#">Lien 5</a></li>
-				</ul>
-			</nav>
+				<div class="header-right">
+					<button id="theme-toggle" aria-label="Changer de thème"><i class="nf nf-fa-sun"></i></button>
+				</div>
+			</header>
+
+			<main>
+				<div id="summary">
+					<div id="profile">
+						<div class="command" aria-hidden="true">
+							<p>whoami</p>
+						</div>
+
+						<div id="profile-picture">
+							<img src="./assets/profile.jpeg" alt="Photo de profil">
+						</div>
+
+						<h1>
+							Arovanjanahary R. <br>
+							<span>RANDRIANARISOA</span>
+						</h1>
+
+						<p class="description">
+							&Eacute;tudiant en &Eacute;lectronique, Systèmes Informatiques et Intelligence Artificielle
+						</p>
+					</div>
+
+					<div id="abilities">
+						<h2>Compétences</h2>
+
+						<div class="ab-category">
+							<h3>Langages de programmation</h3>
+
+							<ul>
+								<li>C/C++</li>
+								<li>ASM x86-64</li>
+								<li>Python</li>
+								<li>Java</li>
+								<li>PHP</li>
+								<li>Bash</li>
+								<li>SQL (MariaDB)</li>
+								<li>Lua</li>
+								<li>C#</li>
+								<li>Objective-C</li>
+								<li>Ruby</li>
+								<li>Rust</li>
+								<li>Kotlin</li>
+								<li>JSX/TSX</li>
+								<li>Fortran</li>
+								<li>Pascal</li>
+								<li>GoLang</li>
+								<li>COBOL</li>
+								<li>Makefile</li>
+								<li>CMake</li>
+								<li>Meson</li>
+								<li>NoSQL (MongoDB)</li>
+							</ul>
+
+							<h3>Systèmes et bas niveau</h3>
+
+							<ul>
+								<li>Linux</li>
+								<li>Windows</li>
+								<li>IA-32</li>
+								<li>AMD-64</li>
+								<li>Programmation BIOS/UEFI</li>
+							</ul>
+
+							<h3>Embarqué et électronique</h3>
+
+							<ul>
+								<li>Arduino</li>
+								<li>ESP32</li>
+								<li>IEEE 802.11</li>
+								<li>IEEE 802.15.1</li>
+								<li>&Eacute;lectronique analogique</li>
+								<li>&Eacute;lectronique numérique</li>
+							</ul>
+
+							<h3>Web</h3>
+
+							<ul>
+								<li>WordPress</li>
+								<li>Symfony</li>
+								<li>Laravel</li>
+								<li>Node.js</li>
+								<li>Nginx</li>
+								<li>Apache</li>
+								<li>Sassy CSS</li>
+							</ul>
+
+							<h3>Logiciels, outils et environnements</h3>
+
+							<ul>
+								<li>Android</li>
+								<li>LaTeX</li>
+								<li>API REST</li>
+								<li>API CRUD</li>
+								<li>Docker</li>
+								<li>Git</li>
+								<li>SDL2/3</li>
+								<li>Scapy</li>
+								<li>LibGDX</li>
+								<li>Qt5/Qt6</li>
+								<li>SFML</li>
+							</ul>
+
+							<h3>Langues</h3>
+
+							<div class="langs">
+								<p>Fran&ccedil;ais<span id="fr-bar"></span></p>
+								<p>Anglais<span id="en-bar"></span></p>
+							</div>
+						</div>
+					</div>
+
+					<div id="contacts">
+						<h2>Contacts</h2>
+
+						<ul>
+							<li><span><i class="nf nf-md-email"></i> Email</span><a href="mailto:rarovanjanahary@gmail.com">rarovanjanahary@gmail.com</a></li>
+							<li><span><i class="nf nf-md-github"></i> GitHub</span><a href="https://github.com/aro-x64">aro-x64</a></li>
+							<li><span><i class="nf nf-linux-codeberg"></i> Codeberg</span><a href="https://codeberg.org/aro-x64">aro-x64</a></li>
+						</ul>
+					</div>
+
+					<a id="download" href="./assets/cv.pdf" download><i class="nf nf-oct-download" aria-hidden="true"></i>Télécharger le CV (PDF)</a>
+				</div>
+
+				<div id="details">
+					<div class="content-block">
+						<div class="command" aria-hidden="true">
+							<p>cat profile.md</p>
+						</div>
+
+						<h2>Profil</h2>
+
+						<p>
+							Étudiant en électronique, systèmes informatiques et 
+							intelligence artificielle à l'ISPM (Antananarivo), 
+							je m'intéresse à ce qui se passe sous l'application : 
+							noyaux, protocoles, firmware, rétro-ingénierie. 
+							J'apprends en construisant : un noyau 64 bits en 
+							NASM et en C, un système de contrôle d'accès qui va du 
+							lecteur RFID à l'application Android, un moniteur de 
+							communications sans fil.
+						</p>
+					</div>
+
+					<div class="content-block">
+						<div class="command" aria-hidden="true">
+							<p>ls -l projects/</p>
+						</div>
+
+						<h2>Mes projets</h2>
+
+						<div class="projects-container">
+							<article>
+								<div class="article-head">
+									<h3>TropixOS</h3>
+
+									<p class="status">
+										noyau &bull; GPLv3
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Noyau 64 bits x86-64 écrit en NASM et en C : table des interruptions (IDT), routines d'interruption et gestion des exceptions.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<a href="https://codeberg.org/aro-x64/TropixOS">Codeberg</a>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>Vaulture</h3>
+
+									<p class="status">
+										sécurité
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Système complet : interface en ligne de commande vshell, firmware ESP32, application Android et pile serveur.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>Dépôt privé</span>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>Factoriseur d'expression logique</h3>
+
+									<p class="status">
+										logique
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Un ensemble de fonction Python pour résoudre une expression booléenne en forme canonique conjonctive et disjonctive.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>En cours, non publié</span>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>ZiLang</h3>
+
+									<p class="status">
+										langage
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Un mini-langage de programmation compilé.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>En cours, non publié</span>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>Autograd</h3>
+
+									<p class="status">
+										deep-learning
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Une librairie Python légère pour faire du deep-learning doté de son propre moteur d'autodiférenciation.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>En cours, non publié</span>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>Shelly</h3>
+
+									<p class="status">
+										shell
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Un shell basique pour exécuter des commandes UNIX.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>En cours, non publié</span>
+								</div>
+							</article>
+
+							<article>
+								<div class="article-head">
+									<h3>Deauth</h3>
+
+									<p class="status">
+										cybersécurité
+									</p>
+								</div>
+
+								<div class="article-main">
+									<p>
+										Un outil en ligne de commande pour effectuer des attaques réseaux standards.
+									</p>
+								</div>
+
+								<div class="article-footer">
+									<span>En cours, non publié</span>
+								</div>
+							</article>
+
+						</div>
+					</div>
+
+					<div class="content-block">
+						<div class="command" aria-hidden="true">
+							<p>git log --oneline academic-career</p>
+						</div>
+
+						<h2>Parcours académique</h2>
+
+						<div class="ac-career-container">
+							<div class="ac-career-row">
+								<p>f7c2a9e</p>
+								<div class="ac-career-details">
+									<h4>L2 Électronique, Systèmes Informatiques et IA (ESIIA)</h4>
+									<p>2026 - 2027 &bull; ISPM</p>
+									<ul>
+										<li>Électronique</li>
+										<li>Systèmes informatiques</li>
+										<li>Intelligence artificielle</li>
+									</ul>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>b41d8f3</p>
+								<div class="ac-career-details">
+									<h4>L1 Électronique, Systèmes Informatiques et IA (ESIIA)</h4>
+									<p>2025 - 2026 &bull; ISPM</p>
+									<ul>
+										<li>Électronique</li>
+										<li>Programmation</li>
+									</ul>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>9e05c7a</p>
+								<div class="ac-career-details">
+									<h4>L2 Mathématiques et Informatique</h4>
+									<p>2024 - 2025 &bull; Université d'Antananarivo (Ankatso)</p>
+									<ul>
+										<li>Algèbre</li>
+										<li>Analyse</li>
+										<li>Algorithmique</li>
+									</ul>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>5a8e1b6</p>
+								<div class="ac-career-details">
+									<h4>L1 Mathématiques et Informatique</h4>
+									<p>2023 - 2024 &bull; Université d'Antananarivo (Ankatso)</p>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>3c6f0d2</p>
+								<div class="ac-career-details">
+									<h4>Baccalauréat série S, spécialité Mathématiques</h4>
+									<p>2022 &bull; Mention Assez Bien</p>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>1d9b4e8</p>
+								<div class="ac-career-details">
+									<h4>BEPC, option B</h4>
+									<p>2019</p>
+								</div>
+							</div>
+
+							<div class="ac-career-row">
+								<p>0a2c5f1</p>
+								<div class="ac-career-details">
+									<h4>CEPE</h4>
+									<p>2015</p>
+								</div>
+							</div>
+						</div>
+					</div>
+
+					<div class="content-block">
+						<h2>Mes centres d'intérêts</h2>
+
+						<div id="interests-container">
+							<div class="interest-card">
+								<h3>Musique</h3>
+								<p>
+									Grand amateur de musique, j'ai des goûts éclectiques qui vont
+									du jazz au classique, en passant par le dancehall.
+								</p>
+							</div>
+
+							<div class="interest-card">
+								<h3>Mathématiques</h3>
+								<p>
+									Passionné d'algèbre, en particulier d'arithmétique modulaire et
+									des quaternions, je m'intéresse aussi à la topologie algébrique
+									et à l'analyse multivariée. J'aime relier la théorie au code et
+									j'ai exploré Manim pour l'animer.
+								</p>
+							</div>
+
+							<div class="interest-card">
+								<h3>Physique</h3>
+								<p>
+									Ce qui m'attire, c'est le passage des lois physiques aux objets
+									concrets : comportement des circuits, charge et décharge d'un
+									condensateur, transmission d'un signal sans fil. Je suis également passioné 
+									par la mécanique relativiste et la mécanique quantique.
+								</p>
+							</div>
+
+							<div class="interest-card">
+								<h3>&Eacute;lectronique et systèmes bas niveau</h3>
+								<p>
+									Du transistor au noyau : montages analogiques et logiques,
+									microcontrôleurs ESP32 et AVR, développement système x86-64 et
+									rétro-ingénierie avec radare2 et pwndbg.
+								</p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</main>
+
+			<footer>
+				<div class="footer-left" aria-hidden="true">
+					<span class="vim-status">NORMAL</span>
+					<p>
+						cv.md
+					</p>
+				</div>
+
+				<div class="footer-right">
+					<a target="_blank" rel="noopener" href="https://catppuccin.com">Catppuccin</a>
+					&bull; utf-8
+					&bull; Antananarivo
+				</div>
+			</footer>
 		</div>
 
-		<div class="main-content">
-			<h2>Teste</h2>
-			<p>
-				Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos soluta quaerat voluptate deleniti
-				sed maxime quasi cupiditate, possimus consequatur recusandae impedit hic repudiandae maiores similique
-				iure temporibus eveniet quod laudantium.
-			</p>
-		</div>
-	</div>
-
-	<footer>
-		<p>Copyright &copy; 2025 - Tous droits réservés.</p>
-	</footer>
-</body>
-
+		<script src="./theme.js"></script>
+		<script src="./collapse.js"></script>
+	</body>
 </html>
