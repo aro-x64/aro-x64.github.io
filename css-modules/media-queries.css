@@ -1,0 +1,98 @@
+@media (max-width: 1200px) {
+	h1 {
+		font-size: 1.1rem;
+	}
+
+	main #summary #abilities .langs p {
+		grid-template-columns: 1fr;
+	}
+
+	main #details .projects-container {
+		grid-template-columns: 1fr;
+	}
+
+	main #details #interests-container {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (max-width: 1100px) {
+	main {
+		grid-template-columns: 1fr;
+	}
+
+	h1 {
+		font-size: 1.5rem;
+	}
+}
+
+@media (max-width: 800px) {
+	header .window-dots {
+		display: none;
+	}
+
+	footer {
+		justify-content: center;
+		padding: 15px;
+	}
+
+	footer .footer-left {
+		display: none;
+	}
+}
+
+@media (max-width: 500px) {
+	body {
+		padding: 8px;
+	}
+
+	.main-container {
+		width: 100%;
+	}
+
+	header {
+		padding: 15px;
+	}
+
+	h1 {
+		font-size: 1.2rem;
+	}
+
+	.command {
+		padding: 7px 15px;
+	}
+
+	main #summary {
+		padding: 15px;
+	}
+
+	main #details {
+		padding: 15px;
+	}
+
+	main #details .projects-container {
+		padding: 8px;
+	}
+
+	main #details #interests-container {
+		padding: 8px;
+	}
+
+	main #details .projects-container article .article-head {
+		flex-direction: column;
+	}
+
+	main #details .ac-career-container {
+		padding: 0;
+	}
+
+	main #details .ac-career-container .ac-career-row {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		transition-duration: 0.01ms !important;
+	}
+}

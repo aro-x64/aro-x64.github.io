@@ -1,0 +1,30 @@
+/*
+	*** FOOTER ***
+*/
+
+footer {
+	display: flex;
+	justify-content: space-between;
+	background-color: var(--mantle);
+	border-bottom-left-radius: var(--gui-border-radius);
+	border-bottom-right-radius: var(--gui-border-radius);
+	border-top: 1px solid var(--overlay1);
+	padding-right: 15px;
+	align-items: center;
+
+	* { font-family: "Mononoki Nerd Font", monospace; }
+
+	.footer-left {
+		display: flex;
+		align-items: center;
+	}
+
+	.vim-status {
+		font-weight: bold;
+		background-color: var(--btn-bg);
+		color: var(--btn-fg);
+		border-bottom-left-radius: var(--gui-border-radius);
+		padding: 15px;
+		margin-right: 15px;
+	}
+}

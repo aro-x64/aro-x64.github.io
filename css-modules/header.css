@@ -1,0 +1,59 @@
+/*
+	*** HEADER ***
+*/
+
+header {
+	display: flex;
+	justify-content: space-between;
+	padding: 15px 30px;
+	align-items: center;
+	background-color: var(--mantle);
+	border-top-left-radius: var(--gui-border-radius);
+	border-top-right-radius: var(--gui-border-radius);
+	border-bottom: 1px solid var(--overlay1);
+
+	* { font-family: "Mononoki Nerd Font", monospace; }
+
+	.header-left {
+		display: flex;
+		gap: 45px;
+		align-items: center;
+
+		p { color: var(--muted); }
+	}
+
+	.header-right {
+		display: flex;
+		gap: 35px;
+		align-items: center;
+	}
+
+	.window-dots {
+		display: flex;
+		align-items: center;
+		gap: 30px;
+	}
+
+	#btn-r, #btn-y, #btn-g {
+		width: 1rem;
+		height: 1rem;
+		border-radius: 50vh;
+	}
+
+	#btn-r { background-color: var(--red); }
+	#btn-y { background-color: var(--yellow); }
+	#btn-g { background-color: var(--green); }
+
+	#theme-toggle {
+		border: none;
+		background-color: transparent;
+		font-size: 1.35em;
+		color: var(--text);
+		padding: 0;
+
+		&:hover {
+			cursor: pointer;
+			color: var(--blue);
+		}
+	}
+}

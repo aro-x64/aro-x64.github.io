@@ -1,0 +1,159 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	transition:
+		color ease-in-out 0.2s,
+		background-color ease-in-out 0.2s,
+		border-color ease-in-out 0.2s;
+}
+
+html, body {
+	width: 100%;
+	min-height: 100vh;
+	overflow-x: hidden;
+	font-size: 100%;
+}
+
+body  {
+	display: flex;
+	flex-direction: column;
+	padding: 15px;
+	background-color: var(--crust);
+	align-items: center;
+	font-size: 1rem;
+	color: var(--text);
+	font-family: "Roboto";
+}
+
+.main-container {
+	display: flex;
+	flex-direction: column;
+	background-color: var(--base);
+	width: 92%;
+	min-height: 500px;
+	border: 1px solid var(--overlay2);
+	border-radius: var(--gui-border-radius);
+}
+
+h1 {
+	font-size: 1.5rem;
+	line-height: 1.3;
+	text-align: left;
+	font-family: "Comfortaa";
+
+	span {
+		font-weight: 700;
+		font-size: 1.3em;
+		color: var(--name);
+	}
+}
+
+h2 {
+	font-size: 1.35rem;
+	position: relative;
+	width: fit-content;
+	margin-bottom: 13px;
+	font-family: "Comfortaa";
+
+	&::after {
+		position: absolute;
+		bottom: -5px;
+		left: 50%;
+		transform: translateX(-50%);
+		background-color: var(--sky);
+		content: "";
+		width: 0;
+		height: 2px;
+		transition: width ease-in 0.3s;
+	}
+
+	&:hover::after { width: 100%; }
+}
+
+h3 {
+	font-size: 1.05rem;
+	font-weight: 700;
+	color: var(--muted);
+	margin-bottom: 10px;
+
+	border-left: 3px solid var(--lavender);
+	padding-left: 12px;
+	font-family: "Comfortaa";
+}
+
+p {
+	line-height: 1.5;
+}
+
+a {
+	color: var(--link);
+	text-decoration: none;
+
+	&:hover {
+		color: var(--link-hover);
+	}
+}
+
+#download {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	background-color: var(--btn-bg);
+	border: none;
+	outline-offset: 3px;
+	color: var(--btn-fg);
+	padding: 12px 30px;
+	border-radius: 9px;
+	font-weight: bold;
+	align-items: center;
+	font-size: 1.1rem;
+	margin: 7px 0;
+
+	i {
+		font-size: 1.2rem;
+		color: var(--btn-fg);
+	}
+
+	&:hover {
+		cursor: pointer;
+		background-color: var(--btn-hover-bg);
+	}
+
+	&:focus-visible { outline: 2px solid var(--text); }
+}
+
+.command {
+	background-color: var(--mantle);
+	width: fit-content;
+	padding: 7px 30px;
+	border-radius: 50vh;
+	margin-bottom: 15px;
+	border: 2px solid var(--overlay1);
+
+	p {
+		font-size: 1.1rem;
+		font-family: "Mononoki Nerd Font", monospace;
+		user-select: none;
+
+		&::before {
+			content: "$";
+			margin-right: 15px;
+			color: var(--green);
+			font-weight: 700;
+		}
+	}
+}
+
+button {
+	color: var(--text);
+	font-weight: bold;
+	border: none;
+	background-color: transparent;
+}
+
+button:hover {
+	color: var(--blue);
+	font-weight: bold;
+	cursor: pointer;
+}
